@@ -1,17 +1,42 @@
-# first_flutter_app
+# Лабораторная работа №2. Знакомство с Flutter.
 
-A new Flutter project.
+В этой лабораторной работе мы похнакомились с инструменртом кроссплатформенной разработки - Flutter. И создали свое первое работающее приложение с помощью этого фреймворка.
 
-## Getting Started
+#### Информация об авторе
 
-This project is a starting point for a Flutter application.
+**ФИО**: Горбачева Маргарита
 
-A few resources to get you started if this is your first Flutter project:
+**Группа**: ИСП-231
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+#### Стек и версии
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Flutter 3.41.1
+
+Dart SDK version: 3.11.0
+
+Платформа: Web (Chrome)
+
+IDE: VS Code
+
+#### Скриншот приложения
+
+![Мое работающее приложение](img/step9_Gorbacheva.png)
+
+## Запуск
+1. Клонировать репозиторий
+
+2. Перейти в папку проекта
+
+3. Выполнить `flutter pub get`
+
+4. Запустить командой `flutter run -d chrome`
+
+#### Что изучено
+
+Изучен фреймворк Flutter, логика созлания приложений на основе фреймворка Flutter:
+- запуск интерфейса
+- добавление виджетов
+- как строиться дерево виджетов
+- основные параметры
+
+
